@@ -1,0 +1,10 @@
+{
+  "accuracy_top1": 0.01953125,
+  "accuracy_top5": 0.0546875,
+  "precision_macro": 0.010288900913900913,
+  "recall_macro": 0.01597222222222222,
+  "f1_macro": 0.012065972222222221,
+  "precision_micro": 0.01953125,
+  "recall_micro": 0.01953125,
+  "f1_micro": 0.01953125
+}

@@ -1,0 +1,23 @@
+version: "3.9"
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    environment:
+      - MODEL_PATH=artifacts/models/vit-cifar100
+      - DEVICE=auto
+    ports:
+      - "8000:8000"
+
+  ui:
+    build:
+      context: .
+      dockerfile: Dockerfile.ui
+    environment:
+      - STREAMLIT_SERVER_PORT=8501
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api

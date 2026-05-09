@@ -1,0 +1,32 @@
+# Short run to verify GPU pipeline (not for final metrics).
+data:
+  dataset_name: cifar100
+  train_split: train
+  test_split: test
+  validation_size: 0.1
+  image_size: 224
+  num_workers: 0
+  max_train_samples: 512
+  max_val_samples: 256
+  max_test_samples: 256
+
+training:
+  output_dir: artifacts/models/vit-cifar100-smoke
+  seed: 42
+  per_device_train_batch_size: 8
+  per_device_eval_batch_size: 16
+  num_train_epochs: 1
+  learning_rate: 0.00002
+  weight_decay: 0.01
+  gradient_accumulation_steps: 1
+  warmup_ratio: 0.1
+  logging_steps: 5
+  eval_steps: 25
+  save_steps: 25
+  use_fp16: true
+  report_to_mlflow: false
+  mlflow_experiment_name: vit-cifar100-smoke
+
+runtime:
+  device: auto
+  num_labels: 100

@@ -1,0 +1,9 @@
+model:
+  pretrained_name: google/vit-base-patch16-224-in21k
+  num_labels: 100
+  ignore_mismatched_sizes: true
+
+baseline:
+  name: resnet18
+  pretrained: false
+  num_labels: 100

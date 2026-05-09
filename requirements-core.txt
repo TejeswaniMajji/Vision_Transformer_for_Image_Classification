@@ -1,0 +1,23 @@
+# Shared dependencies (no PyTorch — install torch/torchvision separately; see README and docs/gpu_setup_windows.md)
+accelerate>=1.1.0
+datasets
+evaluate
+fastapi
+gradio
+matplotlib
+mlflow
+numpy
+pandas
+pillow
+pydantic
+pyyaml
+requests
+scikit-learn
+seaborn
+streamlit
+transformers
+uvicorn[standard]
+pytest
+pytest-cov
+httpx
+ruff

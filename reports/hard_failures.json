@@ -1,0 +1,152 @@
+[
+  {
+    "sample_index": 197,
+    "true_label": "porcupine",
+    "predicted_label": "mushroom",
+    "predicted_confidence": 0.014950891956686974
+  },
+  {
+    "sample_index": 241,
+    "true_label": "cockroach",
+    "predicted_label": "lion",
+    "predicted_confidence": 0.014837785623967648
+  },
+  {
+    "sample_index": 244,
+    "true_label": "boy",
+    "predicted_label": "rose",
+    "predicted_confidence": 0.014496386982500553
+  },
+  {
+    "sample_index": 74,
+    "true_label": "flatfish",
+    "predicted_label": "chimpanzee",
+    "predicted_confidence": 0.014435105957090855
+  },
+  {
+    "sample_index": 134,
+    "true_label": "forest",
+    "predicted_label": "maple_tree",
+    "predicted_confidence": 0.01438842248171568
+  },
+  {
+    "sample_index": 86,
+    "true_label": "snake",
+    "predicted_label": "chimpanzee",
+    "predicted_confidence": 0.01429055817425251
+  },
+  {
+    "sample_index": 110,
+    "true_label": "couch",
+    "predicted_label": "chimpanzee",
+    "predicted_confidence": 0.01428329199552536
+  },
+  {
+    "sample_index": 233,
+    "true_label": "cockroach",
+    "predicted_label": "sea",
+    "predicted_confidence": 0.014278183691203594
+  },
+  {
+    "sample_index": 90,
+    "true_label": "clock",
+    "predicted_label": "boy",
+    "predicted_confidence": 0.014183000661432743
+  },
+  {
+    "sample_index": 250,
+    "true_label": "trout",
+    "predicted_label": "maple_tree",
+    "predicted_confidence": 0.014085816219449043
+  },
+  {
+    "sample_index": 87,
+    "true_label": "forest",
+    "predicted_label": "seal",
+    "predicted_confidence": 0.01408105157315731
+  },
+  {
+    "sample_index": 36,
+    "true_label": "pickup_truck",
+    "predicted_label": "dolphin",
+    "predicted_confidence": 0.01406428124755621
+  },
+  {
+    "sample_index": 81,
+    "true_label": "snake",
+    "predicted_label": "chimpanzee",
+    "predicted_confidence": 0.014049090445041656
+  },
+  {
+    "sample_index": 237,
+    "true_label": "hamster",
+    "predicted_label": "motorcycle",
+    "predicted_confidence": 0.014028084464371204
+  },
+  {
+    "sample_index": 158,
+    "true_label": "cockroach",
+    "predicted_label": "sea",
+    "predicted_confidence": 0.014019293710589409
+  },
+  {
+    "sample_index": 146,
+    "true_label": "couch",
+    "predicted_label": "chimpanzee",
+    "predicted_confidence": 0.01394402701407671
+  },
+  {
+    "sample_index": 72,
+    "true_label": "ray",
+    "predicted_label": "bed",
+    "predicted_confidence": 0.013939940370619297
+  },
+  {
+    "sample_index": 118,
+    "true_label": "pear",
+    "predicted_label": "snail",
+    "predicted_confidence": 0.013859868049621582
+  },
+  {
+    "sample_index": 144,
+    "true_label": "cockroach",
+    "predicted_label": "sea",
+    "predicted_confidence": 0.013815692625939846
+  },
+  {
+    "sample_index": 0,
+    "true_label": "mountain",
+    "predicted_label": "wolf",
+    "predicted_confidence": 0.01380922645330429
+  },
+  {
+    "sample_index": 136,
+    "true_label": "plain",
+    "predicted_label": "snail",
+    "predicted_confidence": 0.013782053254544735
+  },
+  {
+    "sample_index": 191,
+    "true_label": "cockroach",
+    "predicted_label": "lion",
+    "predicted_confidence": 0.013772042468190193
+  },
+  {
+    "sample_index": 167,
+    "true_label": "worm",
+    "predicted_label": "bottle",
+    "predicted_confidence": 0.01374731957912445
+  },
+  {
+    "sample_index": 107,
+    "true_label": "castle",
+    "predicted_label": "pine_tree",
+    "predicted_confidence": 0.013730881735682487
+  },
+  {
+    "sample_index": 235,
+    "true_label": "apple",
+    "predicted_label": "tractor",
+    "predicted_confidence": 0.013726912438869476
+  }
+]

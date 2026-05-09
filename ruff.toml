@@ -1,0 +1,4 @@
+[lint.per-file-ignores]
+"scripts/train.py" = ["E402"]
+"scripts/evaluate.py" = ["E402"]
+"scripts/train_baseline.py" = ["E402"]

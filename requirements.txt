@@ -1,0 +1,5 @@
+# CPU / default PyPI PyTorch (CI and machines without NVIDIA CUDA).
+# For NVIDIA GPU on Windows, use: .\run.ps1 setup-gpu  (CUDA wheels + requirements-core only)
+torch
+torchvision
+-r requirements-core.txt
