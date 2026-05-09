@@ -1,5 +1,7 @@
 # Vision Transformer · CIFAR-100 · End-to-End ML
 
+**GitHub:** [TejeswaniMajji/Vision_Transformer_for_Image_Classification](https://github.com/TejeswaniMajji/Vision_Transformer_for_Image_Classification)
+
 **Training → evaluation → tracking → serving → UI** in one repo: a Vision Transformer (ViT) pipeline on **CIFAR-100**, aimed at **data scientist** and **software engineer** portfolios—reproducible experiments, production-shaped APIs, and a polished inference client.
 
 ### Demo (Streamlit + FastAPI)
